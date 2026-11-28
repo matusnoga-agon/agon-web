@@ -307,3 +307,5 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 .ftr{background:var(--k);border-top:0;color:#9C968F}
 .ftr a{color:#CFCAC3}
 .ftr a:hover{color:var(--g)}
+.h1-gap{display:block;height:.4em}
+.hero h1 .mark{line-height:1.2}
