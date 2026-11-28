@@ -352,3 +352,15 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .arch .l2 .lv{background:rgba(140,255,112,.55);color:var(--k)}
 .arch .l3{background:rgba(140,255,112,.05);border-color:rgba(140,255,112,.18)}
 .arch .l3 .lv{background:rgba(140,255,112,.25);color:#fff}
+/* architektúra bez tmavého pozadia */
+.darkbox.arch{background:transparent;color:var(--k);padding:0;box-shadow:none}
+.arch>.small{color:var(--mu)!important}
+.arch .layer{color:var(--k)}
+.arch .layer>span:not(.lv){color:var(--mu)}
+.arch .l1{background:rgba(140,255,112,.38);border-color:rgba(76,190,52,.70)}
+.arch .l2{background:rgba(140,255,112,.20);border-color:rgba(76,190,52,.40)}
+.arch .l3{background:rgba(140,255,112,.08);border-color:rgba(76,190,52,.22)}
+.arch .l1 .lv{background:var(--k);color:var(--g)}
+.arch .l2 .lv{background:var(--g);color:var(--k)}
+.arch .l3 .lv{background:rgba(140,255,112,.45);color:var(--k)}
+.arch .arrow{color:#3FAE2A}
