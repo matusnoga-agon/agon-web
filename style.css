@@ -302,8 +302,8 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 .sec-dark .num-list i{color:var(--k)}
 .sec-dark .link{color:var(--g)}
 .sec-dark .photo{box-shadow:0 0 0 1px #3A3430}
-.sec-dark+.sec[style*="padding-top:0"]{padding-top:96px}
-@media (max-width:720px){.sec-dark+.sec[style*="padding-top:0"]{padding-top:64px}}
+.sec-dark+.sec[style*="padding-top:0"]{padding-top:96px!important}
+@media (max-width:720px){.sec-dark+.sec[style*="padding-top:0"]{padding-top:64px!important}}
 .ftr{background:var(--k);border-top:0;color:#9C968F}
 .ftr a{color:#CFCAC3}
 .ftr a:hover{color:var(--g)}
