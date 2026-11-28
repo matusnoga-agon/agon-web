@@ -392,3 +392,4 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
   .arch-hub .hrow .layer b{font-size:15px}
   .arch-hub .hrow .layer>span:not(.lv){font-size:13px}
 }
+.arch-hub .layer,.arch-hub .hrow .layer{padding:18px}
