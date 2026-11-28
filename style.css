@@ -368,3 +368,27 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .arch .l1,.arch .l2,.arch .l3{background:rgba(140,255,112,.22);border-color:rgba(76,190,52,.45);box-shadow:none}
 .arch .l1 .lv,.arch .l2 .lv,.arch .l3 .lv{background:var(--g);color:var(--k)}
 .arch .arrow{color:var(--k)!important}
+/* architektúra – BMS v strede */
+.arch-hub{display:flex;flex-direction:column;align-items:stretch}
+.arch-hub>.small{color:var(--mu);margin-bottom:12px}
+.arch-hub .layer{position:relative;background:rgba(140,255,112,.22);border:1px solid rgba(76,190,52,.45);border-radius:14px;padding:18px 18px 18px 72px;color:var(--k)}
+.arch-hub .layer b{display:block}
+.arch-hub .layer>span:not(.lv){display:block;font-size:14px;margin-top:4px;color:var(--mu)}
+.arch-hub .lv{position:absolute;left:18px;top:18px;width:38px;height:38px;border-radius:10px;background:var(--g);color:var(--k);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.arch-hub .hl{width:2px;height:28px;background:var(--k);margin:0 auto}
+.arch-hub .hub{display:flex;align-items:center;gap:14px;align-self:center;background:var(--k);color:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 0 0 6px rgba(140,255,112,.35)}
+.arch-hub .hub b{display:block;font-size:20px}
+.arch-hub .hub span:not(.hub-ic){display:block;font-size:13px;color:#CFCAC3}
+.arch-hub .hub-ic{width:44px;height:44px;border-radius:12px;background:var(--g);color:var(--k);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.arch-hub .hsplit{position:relative;height:28px}
+.arch-hub .hsplit::before{content:"";position:absolute;left:50%;top:0;width:2px;height:14px;background:var(--k);transform:translateX(-1px)}
+.arch-hub .hsplit::after{content:"";position:absolute;left:25%;right:25%;top:14px;height:14px;border:2px solid var(--k);border-bottom:0;border-radius:8px 8px 0 0}
+.arch-hub .hrow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.arch-hub .hrow .layer{padding:62px 16px 16px}
+.arch-hub .hrow .lv{left:16px;top:16px}
+@media (max-width:560px){
+  .arch-hub .hsplit::after{left:25%;right:25%}
+  .arch-hub .hrow .layer{padding:58px 14px 14px}
+  .arch-hub .hrow .layer b{font-size:15px}
+  .arch-hub .hrow .layer>span:not(.lv){font-size:13px}
+}
