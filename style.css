@@ -367,3 +367,4 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 /* architektúra – jednotná farba */
 .arch .l1,.arch .l2,.arch .l3{background:rgba(140,255,112,.22);border-color:rgba(76,190,52,.45);box-shadow:none}
 .arch .l1 .lv,.arch .l2 .lv,.arch .l3 .lv{background:var(--g);color:var(--k)}
+.arch .arrow{color:var(--k)!important}
