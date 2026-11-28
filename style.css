@@ -337,3 +337,5 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .yt-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--g);color:var(--k);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .2s}
 .yt:hover .yt-play{transform:translate(-50%,-50%) scale(1.08)}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.more-refs{font-size:18px;color:var(--k);margin:8px 0 0}
+@media (max-width:720px){.more-refs{font-size:17px}}
