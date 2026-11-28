@@ -325,3 +325,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 .kdl dt{color:#9C968F}.kdl dd{margin:0;color:#fff;font-variant-numeric:tabular-nums}
 .sec-dark.kontakty+.ftr,.kontakty~.ftr{border-top:1px solid #3A3430}
 a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!important;text-decoration:none!important;font:inherit!important;pointer-events:none}
+
+.case-quote{margin:4px 0 0;padding:16px 18px;border-left:4px solid var(--g);background:rgba(140,255,112,.08);border-radius:0 12px 12px 0}
+.case-quote p{margin:0 0 6px;font-size:17px;font-weight:600;color:var(--k)}
+.case-quote cite{font-style:normal;font-size:14px;color:var(--mu)}
