@@ -281,3 +281,7 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 .dev-item .n{flex:0 0 auto;width:40px;height:40px;border-radius:10px;background:var(--g);color:var(--k);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
 .dev-item b{display:block;margin-bottom:4px}
 .dev-item p{margin:0;color:var(--mu);font-size:15px}
+.dev-sub{font-size:20px}
+.dev-day .row>*{flex:1 1 220px}
+.dev-day .layer b{display:block;margin-bottom:4px}
+.dev-day .layer span{font-size:15px}
