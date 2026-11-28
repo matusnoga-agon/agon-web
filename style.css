@@ -339,3 +339,5 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .more-refs{font-size:18px;color:var(--k);margin:8px 0 0}
 @media (max-width:720px){.more-refs{font-size:17px}}
+.kontakty-page{min-height:calc(100vh - 200px)}
+.kh1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:0;color:#fff}
