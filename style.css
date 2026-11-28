@@ -309,3 +309,18 @@ input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{out
 .ftr a:hover{color:var(--g)}
 .h1-gap{display:block;height:.4em}
 .hero h1 .mark{line-height:1.2}
+
+/* kontakty */
+.kontakty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:900px){.kontakty-grid{grid-template-columns:1fr}}
+.kcard{background:#241E18;border:1px solid #3A3430;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.kcard h3{margin:6px 0 4px;font-size:20px}
+.kcard a{color:#fff;font-weight:600;font-size:17px;text-decoration:none}
+.kcard a:hover{color:var(--g)}
+.kcard p{margin:0;font-size:15px}
+.kcard .kaddr{color:#fff;font-size:17px;line-height:1.5}
+.kcard .klink{color:var(--g);font-size:15px;margin-top:auto;padding-top:8px}
+.kic{width:44px;height:44px;border-radius:12px;background:var(--g);color:var(--k);display:flex;align-items:center;justify-content:center}
+.kdl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:6px 0 0;font-size:15px}
+.kdl dt{color:#9C968F}.kdl dd{margin:0;color:#fff;font-variant-numeric:tabular-nums}
+.sec-dark.kontakty+.ftr,.kontakty~.ftr{border-top:1px solid #3A3430}
