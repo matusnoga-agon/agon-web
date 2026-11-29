@@ -393,3 +393,17 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
   .arch-hub .hrow .layer>span:not(.lv){font-size:13px}
 }
 .arch-hub .layer,.arch-hub .hrow .layer{padding:18px}
+/* EPBD */
+.epbd-grid{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:16px}
+@media (max-width:900px){.epbd-grid{grid-template-columns:1fr}}
+.ep{background:rgba(140,255,112,.22);border:1px solid rgba(76,190,52,.45);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.ep-kw{font-family:var(--fh);font-size:30px;font-weight:700;line-height:1.1;color:var(--k)}
+.ep-row{display:flex;flex-direction:column;gap:2px;padding-top:12px;border-top:1px solid rgba(76,190,52,.35)}
+.ep-row b{font-size:16px}
+.ep-row span{color:var(--t2);font-size:15px}
+.ep-k{background:var(--k);border-color:var(--k);color:#fff}
+.ep-k .ep-kw{color:var(--g);font-size:22px}
+.ep-k .ticks li{color:#E3E0DB;font-size:15px}
+.ep-note{display:flex;gap:24px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:24px}
+.ep-note p{margin:0;max-width:760px;color:var(--t2)}
+@media (max-width:900px){.ep-note{flex-direction:column;align-items:flex-start}}
