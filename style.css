@@ -407,3 +407,11 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .ep-note{display:flex;gap:24px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:24px}
 .ep-note p{margin:0;max-width:760px;color:var(--t2)}
 @media (max-width:900px){.ep-note{flex-direction:column;align-items:flex-start}}
+
+/* znak AGON – decentne */
+.sec-dark::after{content:"";position:absolute;width:520px;height:520px;right:-170px;top:-40px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%224%204%2056%2056%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%238CFF70%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20transform%3D%22translate%2832%2032%29%20scale%281.35%29%20translate%28-32%20-32%29%22%3E%3Cpath%20d%3D%22M48.3357%2029.5747A15%2015%200%200%201%2038.0675%2047.3598%22/%3E%3Cpath%20d%3D%22M48.3357%2029.5747A15%2015%200%200%201%2038.0675%2047.3598%22%20transform%3D%22rotate%28120%2032%2032%29%22/%3E%3Cpath%20d%3D%22M48.3357%2029.5747A15%2015%200%200%201%2038.0675%2047.3598%22%20transform%3D%22rotate%28240%2032%2032%29%22/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;opacity:.09;pointer-events:none}
+@media (max-width:720px){.sec-dark::after{width:260px;height:260px;right:-120px;top:-120px;opacity:.07}}
+.ftr .wrap{align-items:center}
+.ftr-brand{display:flex;align-items:center;gap:10px}
+.ftr-mark{width:24px;height:24px}
+.ftr-brand b{font-family:var(--fh);font-weight:700;letter-spacing:.06em;color:#fff;font-size:15px}
