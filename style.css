@@ -415,3 +415,9 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .ftr-brand{display:flex;align-items:center;gap:10px}
 .ftr-mark{width:24px;height:24px}
 .ftr-brand b{font-family:var(--fh);font-weight:700;letter-spacing:.06em;color:#fff;font-size:15px}
+
+.logo .brand{display:inline-flex;align-items:center;gap:.32em}
+.brand-mark{width:.95em;height:.95em;flex:0 0 auto;color:var(--k)}
+.nav a{white-space:nowrap}
+@media (min-width:921px) and (max-width:1380px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
+@media (min-width:921px) and (max-width:1120px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
