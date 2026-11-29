@@ -421,3 +421,6 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .nav a{white-space:nowrap}
 @media (min-width:921px) and (max-width:1380px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
 @media (min-width:921px) and (max-width:1120px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
+/* znak v hlavičke v zelenom štvorčeku */
+.logo .brand{gap:.38em}
+.logo .brand-mark{width:1.15em;height:1.15em;padding:.16em;background:var(--g);border-radius:.26em;color:var(--k);box-sizing:border-box}
