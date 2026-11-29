@@ -1,5 +1,6 @@
 (function () {
   'use strict';
+  var EN = document.documentElement.lang === 'en';
 
   /* ---------- mobilné menu ---------- */
   var mb = document.querySelector('.menu-btn');
@@ -27,7 +28,12 @@
   /* ---------- AI kalkulačka úspor ---------- */
   var calc = document.getElementById('calc');
   if (calc) {
-    var types = {
+    var types = EN ? {
+      retail: { label: 'Retail / shopping centre', tip: 'simultaneous heating and cooling, ventilation by CO₂ and opening hours, skylights and lighting.' },
+      office: { label: 'Office', tip: 'zones by occupancy, office schedules, heat recovery and fan coils.' },
+      hotel: { label: 'Hotel', tip: 'rooms by occupancy, domestic hot water, boiler room and weather-compensated control.' },
+      industry: { label: 'Industry', tip: 'compressors, peak demand, solar PV with battery and control by electricity prices.' }
+    } : {
       retail: { label: 'Retail / OC', tip: 'súbeh kúrenia a chladenia, VZT podľa CO₂ a otváracích hodín, svetlíky a osvetlenie.' },
       office: { label: 'Administratíva', tip: 'zóny podľa obsadenosti, rozvrhy kancelárií, rekuperácia a fancoily.' },
       hotel: { label: 'Hotel', tip: 'izby podľa obsadenosti, príprava TÚV, kotolňa a ekvitermické riadenie.' },
@@ -37,7 +43,7 @@
     var MIN = 0.15, MAX = 0.30, BASE = 0.4, PER_SYSTEM = 0.12;
 
     var state = { type: 'retail', cost: 150000, sys: { kur: true, chl: true, vzt: true, osv: false, fve: false } };
-    var fmt = function (n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' €'; };
+    var fmt = EN ? function (n) { return '€' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); } : function (n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' €'; };
     var $ = function (id) { return document.getElementById(id); };
 
     function render() {
@@ -66,7 +72,14 @@
   var panel = document.querySelector('.chat-panel');
   var log = document.querySelector('.chat-log');
   var PHONE = '+421 907 741 831';
-  var answers = [
+  var answers = EN ? [
+    { k: ['price', 'cost', 'how much', 'budget', 'quote'], a: 'The price depends on the type of building, the scope and your goals. We start with a communication test and a design, from which you get a budget with a clear scope. Leave me your e-mail or phone number and we will prepare an indicative budget free of charge.' },
+    { k: ['modbus', 'connect', 'existing', 'old', 'siemens', 'honeywell', 'integrat'], a: 'In most cases, yes – via Modbus TCP/RTU, M-Bus, DALI or digital and analogue signals. We always verify this with a communication test before a binding quote.' },
+    { k: ['solar', 'pv', 'photovolt', 'battery', 'batteries', 'bess', 'charg', 'wallbox', 'peak'], a: 'Yes, we control solar PV, batteries and chargers based on building consumption, reserved capacity and electricity prices. You will find more on the Solar PV & batteries page.' },
+    { k: ['smart', 'home', 'house', 'apartment', 'flat', 'developer', 'family'], a: 'We also do smart homes for family houses and residential developments. We would be happy to welcome you to our showroom at K cintorínu 2 in Závodie (Žilina, Slovakia).' },
+    { k: ['licen', 'monthly', 'subscription', 'fee'], a: 'The controls run without monthly licence fees. Service and monitoring can be ordered separately.' },
+    { k: ['consult', 'meet', 'appointment', 'survey', 'visit', 'call', 'contact'], a: 'Great! Send me your e-mail or phone number here and we will get back to you within 24 hours with a date. Or call ' + PHONE + '. The consultation takes 60 minutes and is free.' }
+  ] : [
     { k: ['cena', 'stoj', 'koľko', 'kolko', 'rozpočet', 'rozpocet', 'cenu'], a: 'Cena závisí od typu budovy, rozsahu a cieľov. Začíname testom komunikácie a návrhom, z ktorého dostanete rozpočet s jasným rozsahom. Nechajte mi e-mail alebo telefón a pripravíme orientačný rozpočet zdarma.' },
     { k: ['modbus', 'napoj', 'existuj', 'starý', 'stary', 'siemens', 'honeywell', 'integr'], a: 'Vo väčšine prípadov áno – cez Modbus TCP/RTU, M-Bus, DALI alebo digitálne a analógové signály. Pred záväznou ponukou to vždy overíme testom komunikácie.' },
     { k: ['fve', 'fotovolt', 'batér', 'bater', 'bess', 'solár', 'solar', 'nabíj', 'nabij', 'wallbox', 'špičk', 'spick'], a: 'Áno, riadime FVE, batérie a nabíjačky podľa spotreby budovy, rezervovanej kapacity a cien elektriny. Viac nájdete na stránke FVE a batérie.' },
@@ -74,7 +87,7 @@
     { k: ['licenc', 'mesačn', 'mesacn', 'poplat'], a: 'Riadenie beží bez mesačných licenčných poplatkov. Servis a monitoring si môžete objednať samostatne.' },
     { k: ['konzult', 'stretn', 'termín', 'termin', 'obhliad', 'zavolaj', 'kontakt'], a: 'Výborne! Napíšte mi sem e-mail alebo telefón a do 24 hodín sa ozveme s termínom. Alebo volajte ' + PHONE + '. Konzultácia trvá 60 minút a je zdarma.' }
   ];
-  var quick = ['Koľko stojí BMS?', 'Napojíte náš existujúci systém?', 'Riešite aj FVE a batérie?', 'Chcem konzultáciu'];
+  var quick = EN ? ['How much does a BMS cost?', 'Can you connect our existing system?', 'Do you also do solar PV and batteries?', 'I want a consultation'] : ['Koľko stojí BMS?', 'Napojíte náš existujúci systém?', 'Riešite aj FVE a batérie?', 'Chcem konzultáciu'];
 
   function add(text, who) {
     var d = document.createElement('div');
@@ -87,7 +100,7 @@
   function reply(text) {
     var t = document.createElement('div');
     t.className = 'msg bot';
-    t.innerHTML = '<span class="typing" aria-label="píše"><i></i><i></i><i></i></span>';
+    t.innerHTML = '<span class="typing" aria-label="' + (EN ? 'typing' : 'píše') + '"><i></i><i></i><i></i></span>';
     log.appendChild(t); log.scrollTop = log.scrollHeight;
     setTimeout(function () { t.textContent = text; log.scrollTop = log.scrollHeight; }, 700);
   }
@@ -96,12 +109,12 @@
     var contact = /[^\s@]+@[^\s@]+\.[^\s@]+/.test(q) || /(\+?\d[\d\s]{7,})/.test(q);
     if (contact) {
       sendForm('chat', { sprava: q, stranka: location.pathname });
-      return 'Ďakujem, kontakt mám. Ozveme sa vám do 24 hodín.';
+      return EN ? 'Thank you, I have your contact. We will get back to you within 24 hours.' : 'Ďakujem, kontakt mám. Ozveme sa vám do 24 hodín.';
     }
     for (var i = 0; i < answers.length; i++) {
       for (var j = 0; j < answers[i].k.length; j++) { if (s.indexOf(answers[i].k[j]) !== -1) return answers[i].a; }
     }
-    return 'Na toto vám najlepšie odpovie náš technik. Nechajte mi e-mail alebo telefón a ozveme sa, prípadne volajte ' + PHONE + '.';
+    return EN ? 'Our engineer is the best person to answer this. Leave me your e-mail or phone number and we will get back to you, or call ' + PHONE + '.' : 'Na toto vám najlepšie odpovie náš technik. Nechajte mi e-mail alebo telefón a ozveme sa, prípadne volajte ' + PHONE + '.';
   }
   function ask(q) { add(q, 'me'); reply(answer(q)); }
 
@@ -109,7 +122,7 @@
     document.querySelectorAll('[data-chat]').forEach(function (b) {
       b.addEventListener('click', function () {
         var open = panel.classList.toggle('open');
-        if (open && !log.children.length) add('Dobrý deň, som asistent AGON. Pomôžem s BMS, EMS, MaR, energiou aj smart home. Čo riešite?', 'bot');
+        if (open && !log.children.length) add(EN ? 'Hello, I am the AGON assistant. I can help with BMS, EMS, HVAC controls, energy and smart home. What are you working on?' : 'Dobrý deň, som asistent AGON. Pomôžem s BMS, EMS, MaR, energiou aj smart home. Čo riešite?', 'bot');
         if (open) panel.querySelector('input').focus();
       });
     });

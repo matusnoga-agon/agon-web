@@ -419,5 +419,15 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .logo .brand{display:inline-flex;align-items:center;gap:.32em}
 .brand-mark{width:.95em;height:.95em;flex:0 0 auto;color:var(--k)}
 .nav a{white-space:nowrap}
-@media (min-width:921px) and (max-width:1380px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
-@media (min-width:921px) and (max-width:1120px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
+@media (min-width:921px) and (max-width:1520px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
+@media (min-width:921px) and (max-width:1200px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
+/* prepínač jazyka */
+.lang{display:inline-flex;align-items:center;border:1px solid var(--bd2);border-radius:999px;padding:3px;gap:2px;font-size:12px;font-weight:600;letter-spacing:.04em;text-decoration:none}
+.lang span{padding:4px 8px;border-radius:999px;color:var(--mu)}
+.lang span.on{background:var(--k);color:#fff}
+.lang:hover span:not(.on){color:var(--k)}
+@media (max-width:920px){.nav .lang{align-self:flex-start;margin:14px 0 4px;border-bottom:1px solid var(--bd2)!important;padding:3px!important}}
+
+.logo{flex-shrink:0}
+@media (min-width:921px) and (max-width:1020px){.nav{gap:9px;font-size:12.5px}.nav .lang{font-size:11px}.nav .lang span{padding:3px 6px}.nav .btn{padding-left:12px;padding-right:12px;font-size:13px}}
+@media (min-width:921px) and (max-width:1000px){.hdr .wrap{gap:10px}.nav{gap:7px;font-size:12px}.logo img{height:25px}.logo .brand{font-size:19px;padding-right:8px}.nav .btn{padding-left:10px;padding-right:10px;font-size:12px}}
