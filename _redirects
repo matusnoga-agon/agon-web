@@ -1,0 +1,27 @@
+# Staré adresy z Miowebu -> nový web (301 = trvalé presmerovanie)
+/bms-mar                      /bms-a-mar.html                301
+/bms-mar/*                    /bms-a-mar.html                301
+/riadenie-fve-bess            /fve-a-baterie.html            301
+/riadenie-fve-bess/*          /fve-a-baterie.html            301
+/loxone-inteligentna-domacnost    /smart-home.html           301
+/loxone-inteligentna-domacnost/*  /smart-home.html           301
+/zonova-regulacia-kurenia     /smart-home.html               301
+/zonova-regulacia-kurenia/*   /smart-home.html               301
+/referencie                   /#referencie                   301
+/referencie/*                 /#referencie                   301
+/kontakt                      /kontakt.html                  301
+/kontakt/*                    /kontakt.html                  301
+/konzultacia                  /#kontakt                      301
+/konzultacia/*                /#kontakt                      301
+/ochrana-osobnych-udajov      /ochrana-osobnych-udajov.html  301
+/ochrana-osobnych-udajov/*    /ochrana-osobnych-udajov.html  301
+/obchodne-podmienky           /kontakt.html                  301
+/obchodne-podmienky/*         /kontakt.html                  301
+/blog                         /                              301
+/blog/*                       /                              301
+/spolupraca-loxone-s-vaillant/*                            /bms-a-mar.html  301
+/spolupraca-loxone-s-vaillant                              /bms-a-mar.html  301
+/vyuzite-fotovoltaiku-na-maximum/*                         /bms-a-mar.html  301
+/vyuzite-fotovoltaiku-na-maximum                           /bms-a-mar.html  301
+/od-inteligentnych-domacnosti-k-automatizacii-budov-a-priemyslu/*  /bms-a-mar.html  301
+/od-inteligentnych-domacnosti-k-automatizacii-budov-a-priemyslu    /bms-a-mar.html  301
