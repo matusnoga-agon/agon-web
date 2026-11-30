@@ -422,50 +422,12 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 @media (min-width:921px) and (max-width:1380px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
 @media (min-width:921px) and (max-width:1120px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
 
-/* vizualizácia toku energie (úvod) */
-.ev{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,1fr);gap:28px;align-items:center}
-.ev-scene{position:relative;border-radius:20px;background:radial-gradient(ellipse at 50% 55%,#24301f 0%,#16130e 62%);border:1px solid rgba(140,255,112,.18);overflow:hidden}
-.ev-svg{display:block;width:100%;height:auto}
-.ev-svg .pad{fill:#221d17;stroke:rgba(140,255,112,.12)}
-.ev-svg .bx-l{fill:#2b2620}.ev-svg .bx-r{fill:#3a342c}.ev-svg .bx-t{fill:#4a443b}
-.ev-svg .edge{fill:none;stroke:#8CFF70;stroke-width:2;opacity:.75}
-.ev-svg .win{fill:#f3cf86;opacity:.82}
-.ev-svg .gate{fill:#1d1914;stroke:#55504a}
-.ev-svg .pv{fill:#1d3553;stroke:#5c8fc7;stroke-width:.8}
-.ev-svg .pvg{transition:opacity .8s}
-.ev-svg .hv-l{fill:#8d8a85}.ev-svg .hv-r{fill:#b1aea8}.ev-svg .hv-t{fill:#cfccc6}
-.ev-svg .fan-c{fill:#55524d;stroke:#2b2925;stroke-width:1.2}.ev-svg .fan path{stroke:#e9e6e1;stroke-width:2;stroke-linecap:round}
-.ev-svg .bs-l{fill:#d9d6d0}.ev-svg .bs-r{fill:#efede9}.ev-svg .bs-t{fill:#fff}
-.ev-svg .soc{fill:#c9c5be;transition:fill .5s}.ev-svg .soc.on{fill:#3ccf2f}
-.ev-svg .ln{fill:none;stroke:rgba(140,255,112,.22);stroke-width:10;stroke-linejoin:round}
-.ev-svg .ln-glow{fill:none;stroke:#8CFF70;stroke-width:10;opacity:0;filter:url(#glow);transition:opacity .6s;stroke-linejoin:round}
-.ev-svg .fl{fill:none;stroke:#8CFF70;stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:10 14;opacity:0;transition:opacity .6s}
-.ev-svg .fl.out,.ev-svg .fl.in{opacity:1}.ev-svg .ln-glow.out,.ev-svg .ln-glow.in{opacity:.45}
-.ev-svg .fl.out{animation:evOut .7s linear infinite}.ev-svg .fl.in{animation:evIn .7s linear infinite}
-@keyframes evOut{to{stroke-dashoffset:24}}@keyframes evIn{to{stroke-dashoffset:-24}}
-.ev-svg .hub-o{fill:rgba(140,255,112,.12);stroke:#8CFF70;stroke-width:2;animation:evPulse 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-.ev-svg .hub-t{fill:#8CFF70;font:700 15px var(--fb,Inter,sans-serif);letter-spacing:.08em}
-.ev-svg .hub-i{fill:#1B1610;stroke:#8CFF70;stroke-width:3}.ev-svg .bolt{fill:#8CFF70}
-@keyframes evPulse{50%{transform:scale(1.08);opacity:.7}}
-.ev-svg .grid-ic path{fill:none;stroke:#a9a49c;stroke-width:3;stroke-linecap:round}
-.ev-svg .tag rect{fill:rgba(27,22,16,.88);stroke:rgba(140,255,112,.35)}
-.ev-svg .tag .t1{fill:#fff;font:600 16px var(--fb,Inter,sans-serif)}.ev-svg .tag .t2{fill:#8CFF70;font:500 15px var(--fb,Inter,sans-serif)}
-.ev-svg.night .pvg{opacity:.35}.ev-svg.night .win{opacity:1}
-.ev-cap{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;font-size:13px;color:#d8d4cd;background:rgba(27,22,16,.8);border:1px solid rgba(140,255,112,.25);border-radius:999px;padding:6px 12px}
-.ev-cap i{width:8px;height:8px;border-radius:50%;background:#8CFF70;box-shadow:0 0 0 4px rgba(140,255,112,.2)}
-.ev-panel{background:#221d17;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:18px;color:#fff}
-.ev-panel h3{font-size:20px;margin:0}
-.ev-tabs{display:flex;flex-wrap:wrap;gap:6px}
-.ev-tabs button{font:600 12.5px var(--fb);color:#cfcac3;background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 11px;cursor:pointer}
-.ev-tabs button[aria-pressed="true"]{background:#8CFF70;color:#1B1610;border-color:#8CFF70}
-.ev-desc{font-size:15px;line-height:1.5;color:#d8d4cd;min-height:68px;margin:0}
-.ev-rows{display:grid;gap:10px}
-.ev-row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04)}
-.ev-row b{font-size:14px}.ev-row span{font-size:14px;color:#8CFF70;font-weight:600;text-align:right}
-.ev-row small{grid-column:1/-1;font-size:12.5px;color:#a9a49c}
-.ev-kpi{display:flex;align-items:center;gap:14px}
-.ev-kpi svg{flex:0 0 64px}.ev-kpi .bg{stroke:rgba(255,255,255,.12)}.ev-kpi .fg{stroke:#8CFF70;transition:stroke-dashoffset .8s}
-.ev-kpi b{font-size:26px;display:block;line-height:1}.ev-kpi small{font-size:13px;color:#a9a49c}
-.ev-note{font-size:12px;color:#8f8a83;margin:0}
-@media (max-width:920px){.ev{grid-template-columns:1fr}.ev-svg .tag{display:none}.ev-cap{font-size:11.5px;padding:4px 10px;top:10px;left:10px}.ev-svg .hub-t{font-size:22px}}
-@media (prefers-reduced-motion:reduce){.ev-svg .fl{animation:none!important}.ev-svg .hub-o{animation:none}}
+/* EMS – obrázok troch budov (úvod) */
+.ems-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center}
+.ems-list{list-style:none;margin:4px 0 8px;padding:0;display:grid;gap:10px}
+.ems-list li{position:relative;padding-left:22px;font-size:16px;color:#d8d4cd}
+.ems-list li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:#8CFF70;box-shadow:0 0 10px rgba(140,255,112,.7)}
+.ems-list b{color:#fff}
+.ems-img{margin:0;border-radius:20px;overflow:hidden;border:1px solid rgba(140,255,112,.25);box-shadow:0 0 60px rgba(140,255,112,.12)}
+.ems-img img{display:block;width:100%;height:auto}
+@media (max-width:920px){.ems-split{grid-template-columns:1fr;gap:28px}}
