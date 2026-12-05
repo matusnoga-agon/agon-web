@@ -421,3 +421,29 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .nav a{white-space:nowrap}
 @media (min-width:921px) and (max-width:1380px){.nav{gap:16px;font-size:14px}.nav .btn{padding-left:16px;padding-right:16px}}
 @media (min-width:921px) and (max-width:1120px){.nav{gap:11px;font-size:13px}.logo .brand{font-size:22px}.logo img{height:32px}}
+/* Exosphere dashboard (ukážka) */
+.exo{flex:1 1 520px;background:#F5F5F4;border:1px solid var(--bd);border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:12px;box-shadow:0 24px 60px -30px rgba(27,22,16,.35)}
+.exo-top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--mu)}
+.exo-path i{font-style:normal;margin:0 4px}
+.exo-path b{color:var(--k);font-weight:600}
+.exo-live{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:12px;letter-spacing:.08em;color:var(--k)}
+.exo-live .dot{animation:exoPulse 1.6s ease-in-out infinite}
+@keyframes exoPulse{50%{opacity:.35}}
+.exo-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.exo-k{background:#fff;border:1px solid #E7E5E2;border-radius:12px;padding:12px 14px}
+.exo-k small{display:block;font-size:12px;color:var(--mu);margin-bottom:6px}
+.exo-k b{display:flex;align-items:baseline;gap:4px;font-family:var(--fh);font-size:30px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+.exo-k u{text-decoration:none;font-size:13px;color:var(--mu);font-weight:400}
+.exo-chart{background:#fff;border:1px solid #E7E5E2;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.exo-ch-top{display:flex;justify-content:space-between;align-items:center}
+.exo-ch-top small{font-size:12px;color:var(--mu)}
+.exo-tabs{display:flex;gap:4px}
+.exo-tabs i{font-style:normal;font-size:11px;font-weight:600;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:6px;color:var(--mu)}
+.exo-tabs i.on{background:var(--k);color:#fff}
+#exSvg{width:100%;height:150px;display:block}
+.exo-leg{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mu)}
+.exo-leg span{display:inline-flex;align-items:center;gap:6px}
+.exo-leg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.exo-leg i.ln{width:14px;height:0;border-top:2px dashed var(--red);border-radius:0}
+.exo-foot{font-size:12px;color:var(--fa)}
+@media (max-width:720px){.exo{padding:12px;border-radius:18px}.exo-tabs i{width:18px}.exo-path{max-width:70%}.exo-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.exo-k b{font-size:24px}.exo-path{font-size:12px}}
