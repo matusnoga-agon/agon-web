@@ -122,6 +122,42 @@
   </div>
 </section>
 
+<section class="sec exo-sec" id="dashboard" aria-labelledby="exo-h">
+  <div class="wrap split" style="align-items:center">
+    <div class="stack" style="flex:1 1 360px">
+      <span class="eyebrow">Loxone Exosphere</span>
+      <h2 id="exo-h">Celá budova na jednej obrazovke. Naživo.</h2>
+      <p class="lead" style="font-size:17px">Odber zo siete, výroba FVE, stav batérie a rezerva do maximálnej rezervovanej kapacity – prehľadne v cloudovom dashboarde Loxone Exosphere. Na počítači, tablete aj v mobile, pre jednu budovu alebo celú sieť prevádzok.</p>
+      <div class="checks" style="flex-direction:column;gap:8px">
+        <span>Prehľad nákladov a úspor za dnešok, týždeň aj rok</span>
+        <span>Upozornenie skôr, než prekročíte rezervovanú kapacitu</span>
+        <span>Porovnanie viacerých budov a prevádzok</span>
+      </div>
+      <div><a class="btn btn-g" href="#kontakt">Chcem takýto prehľad</a></div>
+    </div>
+    <div class="exo" role="img" aria-label="Ukážka energetického dashboardu v Loxone Exosphere, ilustračné dáta">
+      <div class="exo-top">
+        <span class="exo-path">Ukážková komerčná budova <i>›</i> <b>Energetický prehľad</b></span>
+        <span class="exo-live"><span class="dot"></span>LIVE</span>
+      </div>
+      <div class="exo-kpis">
+        <div class="exo-k"><small>Odber zo siete</small><b><span id="exGrid">604</span><u>kW</u></b></div>
+        <div class="exo-k"><small>Výroba FVE</small><b><span id="exPv">30</span><u>kW</u></b></div>
+        <div class="exo-k"><small>BESS – nabitie</small><b><span id="exBat">90</span><u>%</u></b></div>
+        <div class="exo-k"><small>Rezerva do MRK</small><b><span id="exRes">81</span><u>kW</u></b></div>
+        <div class="exo-k"><small>Úspora FVE dnes</small><b><span id="exSave">–</span><u>€</u></b></div>
+        <div class="exo-k"><small>Náklady dnes</small><b><span id="exCost">–</span><u>€</u></b></div>
+      </div>
+      <div class="exo-chart">
+        <div class="exo-ch-top"><small>Priebeh dňa · kW</small><span class="exo-tabs"><i class="on">D</i><i>W</i><i>M</i><i>Q</i><i>Y</i></span></div>
+        <svg id="exSvg" viewBox="0 0 480 150" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="exo-leg"><span><i style="background:#1B1610"></i>Odber zo siete</span><span><i style="background:#8CFF70"></i>Výroba FVE</span><span><i class="ln"></i>MRK</span></div>
+      </div>
+      <div class="exo-foot">Ilustračné dáta · <span id="exDate"></span></div>
+    </div>
+  </div>
+</section>
+
 <section class="sec sec-alt" id="kalkulacka">
   <div class="wrap calc" id="calc">
     <div class="stack" style="gap:22px">

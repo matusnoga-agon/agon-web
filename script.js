@@ -140,3 +140,56 @@
 })();
 
 document.querySelectorAll('.yt[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title='Video Decathlon Pharos';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.innerHTML='';b.appendChild(f);b.style.cursor='default'},{once:true})});
+
+/* Ukážkový Exosphere dashboard – ilustračné dáta */
+(function () {
+  var svg = document.getElementById('exSvg');
+  if (!svg) return;
+  var MRK = 700, PRICE = 0.17;
+  var now = new Date();
+  var c = Math.cos(2 * Math.PI * (now.getMonth() - 5) / 12);
+  var pvPeak = 140 + 80 * c, half = 4 + 3 * (c + 1) / 2;
+  function pv(h) { var x = (h - 12.5) / half; return Math.abs(x) >= 1 ? 0 : pvPeak * Math.cos(x * Math.PI / 2); }
+  function load(h) { var x = (h - 13) / 7; return 380 + (Math.abs(x) >= 1 ? 0 : 270 * Math.cos(x * Math.PI / 2)) + 18 * Math.sin(h * 2.1); }
+  function grid(h) { var g = load(h) - pv(h); return g > 640 ? 640 + (g - 640) * 0.3 : g; }
+  function hourNow() { var d = new Date(); return d.getHours() + d.getMinutes() / 60; }
+  var W = 480, H = 150, top = 760;
+  function X(h) { return h / 24 * W; }
+  function Y(v) { return H - v / top * H; }
+  function path(f, h1) {
+    var d = 'M0,' + H, h;
+    for (h = 0; h <= h1; h += 0.25) d += ' L' + X(h).toFixed(1) + ',' + Y(f(h)).toFixed(1);
+    return d + ' L' + X(Math.min(h1, 24)).toFixed(1) + ',' + H + ' Z';
+  }
+  function draw(h1) {
+    var g = '';
+    [200, 400, 600].forEach(function (v) { g += '<line x1="0" x2="' + W + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="#ECEAE7" stroke-width="1"/>'; });
+    g += '<path d="' + path(grid, h1) + '" fill="rgba(27,22,16,.10)" stroke="#1B1610" stroke-width="1.6"/>';
+    g += '<path d="' + path(pv, h1) + '" fill="rgba(140,255,112,.55)" stroke="#5FD447" stroke-width="1.4"/>';
+    g += '<line x1="0" x2="' + W + '" y1="' + Y(MRK) + '" y2="' + Y(MRK) + '" stroke="#E73146" stroke-width="1.4" stroke-dasharray="5 4"/>';
+    [6, 12, 18].forEach(function (t) { g += '<text x="' + (X(t) + 3) + '" y="' + (H - 4) + '" font-size="10" fill="#8A847E" font-family="Inter,sans-serif">' + t + ':00</text>'; });
+    g += '<line x1="' + X(h1) + '" x2="' + X(h1) + '" y1="0" y2="' + H + '" stroke="#CFCAC3" stroke-width="1"/>';
+    svg.innerHTML = g;
+  }
+  var el = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return Math.round(n).toLocaleString('sk-SK'); };
+  function update(jitter) {
+    var h = hourNow(), j = function (v) { return jitter ? v * (1 + (Math.random() - 0.5) * 0.03) : v; };
+    var gr = j(grid(h)), p = pv(h) > 0 ? j(pv(h)) : 0;
+    var bat = 88 - 22 * Math.max(0, Math.sin(Math.PI * (h - 8) / 12));
+    var cost = 0, save = 0;
+    for (var t = 0; t < h; t += 0.25) { cost += grid(t) * 0.25 * PRICE; save += pv(t) * 0.25 * PRICE; }
+    el('exGrid').textContent = fmt(gr);
+    el('exPv').textContent = fmt(p);
+    el('exBat').textContent = Math.round(bat);
+    el('exRes').textContent = fmt(Math.max(0, MRK - gr));
+    el('exSave').textContent = fmt(save);
+    el('exCost').textContent = fmt(cost);
+    el('exDate').textContent = new Date().toLocaleDateString('sk-SK') + ' ' + new Date().toLocaleTimeString('sk-SK', { hour: '2-digit', minute: '2-digit' });
+    draw(h);
+  }
+  update(false);
+  if (!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    setInterval(function () { update(true); }, 3000);
+  }
+})();
