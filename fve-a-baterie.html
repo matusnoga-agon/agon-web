@@ -108,16 +108,21 @@
 <section class="sec sec-alt" id="spotove-ceny">
   <div class="wrap spot">
     <figure class="spot-img"><img src="spot-ceny-graf.jpg" alt="Graf spotových cien elektriny počas dňa: najnižšie ceny v noci, najvyššie ráno a podvečer" width="760" height="1406" loading="lazy"><figcaption>Ukážka: spotové ceny elektriny počas jedného dňa</figcaption></figure>
-    <div class="stack" style="gap:16px">
+    <div class="stack" style="gap:18px">
       <span class="eyebrow">Plánovanie podľa cien elektriny</span>
-      <h2>Ak máte spotovú cenu, riadenie nakupuje vtedy, keď je elektrina lacná</h2>
-      <p class="lead" style="font-size:17px">Týka sa to len odberateľov na <b>spotovom trhu</b> (dynamická cena po hodinách alebo štvrťhodinách). Pri fixnej cene od dodávateľa sa riadenie zameriava na vlastnú spotrebu z FVE a orezanie špičiek.</p>
-      <ul class="ticks">
-        <li>Cena sa počas dňa výrazne mení – v ukážke od 0,26 do 0,81 €/kWh. Najlacnejšie býva v noci, najdrahšie ráno a podvečer.</li>
-        <li>Loxone si každý deň načíta ceny na ďalší deň a naplánuje nabíjanie batérie, áut a ohrev TÚV do najlacnejších hodín.</li>
-        <li>V najdrahších hodinách budova čerpá z batérie a odkladá veľké spotrebiče.</li>
-        <li>Prebytok z FVE sa predá do siete len vtedy, keď sa to oplatí.</li>
-      </ul>
+      <h2>Spotová cena? Nabíjať lacno, míňať draho.</h2>
+      <span class="spot-pill">Len ak odoberáte elektrinu na spotovom trhu</span>
+      <div class="pstrip" aria-label="Ceny elektriny počas dňa: lacno v noci, draho ráno a podvečer">
+        <div class="pnote" style="grid-column:1/7"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 16V9M9 12l3-3 3 3"/></svg>Nabíja</span></div>
+        <div class="pnote r" style="grid-column:17/20"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 9v7M9 13l3 3 3-3"/></svg>Z batérie</span></div>
+        <div class="pbar"><i class="b-g"></i><i class="b-g"></i><i class="b-g"></i><i class="b-g"></i><i class="b-g"></i><i class="b-g"></i><i class="b-l"></i><i class="b-r"></i><i class="b-r"></i><i class="b-y"></i><i class="b-y"></i><i class="b-y"></i><i class="b-l"></i><i class="b-y"></i><i class="b-y"></i><i class="b-y"></i><i class="b-r"></i><i class="b-r"></i><i class="b-r"></i><i class="b-y"></i><i class="b-l"></i><i class="b-g"></i><i class="b-g"></i><i class="b-g"></i></div>
+        <div class="paxis"><span>0:00</span><span>6:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+      </div>
+      <div class="ptiles">
+        <div><b class="g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 16V9M9 12l3-3 3 3"/></svg></b><span>Lacné hodiny<br><strong>nabíja batériu</strong></span></div>
+        <div><b class="r"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M10 2h4M12 9v7M9 13l3 3 3-3"/></svg></b><span>Drahé hodiny<br><strong>čerpá z batérie</strong></span></div>
+        <div><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></b><span>Ceny deň vopred<br><strong>plán automaticky</strong></span></div>
+      </div>
     </div>
   </div>
 </section>
