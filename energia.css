@@ -1,0 +1,29 @@
+/* FVE a batérie – grafy a ikony (z prezentácie Terchová) */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cmp-box{border-radius:22px;padding:28px;background:#1B1610;color:#fff;display:flex;flex-direction:column;gap:14px}
+.cmp-box.bad{border:1.5px solid #C98B3D}
+.cmp-box.good{border:2px solid var(--g)}
+.cmp-box h3{display:flex;align-items:center;gap:10px;font-size:22px;margin:0}
+.cmp-box.bad h3{color:#F2A54A}.cmp-box.good h3{color:var(--g)}
+.cmp-box svg.dia{width:100%;height:auto;display:block}
+.cmp-box p{margin:0;font-size:16px;color:#E9E5DF;line-height:1.5}
+.cmp-note{font-size:14px;color:var(--mu);margin:0}
+.day{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
+.day-chart{background:#120F0B;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:24px}
+.day-chart h3{font-size:18px;color:#fff;margin:0 0 8px}
+.day-chart svg{width:100%;height:auto;display:block}
+.benef{display:grid;gap:18px}
+.benef li{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;list-style:none}
+.benef ul{padding:0;margin:0;display:grid;gap:18px}
+.benef .bi{width:52px;height:52px;border-radius:14px;border:1.5px solid rgba(140,255,112,.55);display:grid;place-items:center;color:var(--g);background:rgba(140,255,112,.06)}
+.benef b{display:block;color:var(--g);font-size:18px;margin-bottom:2px}
+.benef span{color:#CFCAC3;font-size:15px;line-height:1.45}
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.steps4 .s{border:1.5px solid rgba(140,255,112,.6);border-radius:18px;padding:22px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.steps4 .top{display:flex;justify-content:space-between;align-items:center}
+.steps4 .n{width:40px;height:40px;border-radius:50%;border:2px solid var(--k);display:grid;place-items:center;font-weight:700}
+.steps4 .top svg{color:var(--k)}
+.steps4 h3{font-size:19px;margin:0}
+.steps4 p{margin:0;font-size:15px;color:var(--t2)}
+@media (max-width:920px){.cmp,.day{grid-template-columns:1fr}.steps4{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps4{grid-template-columns:1fr}.cmp-box{padding:20px}}
