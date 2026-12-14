@@ -492,3 +492,14 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .epbd-band span{color:var(--g);font-weight:600}
 .pl-num{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;color:var(--t2)}
 .src{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+/* schéma budovy – úvod */
+.bld{margin:0;border:1px solid rgba(255,255,255,.1);border-radius:var(--r);background:rgba(255,255,255,.025);padding:28px 20px 20px}
+.bld-svg{width:100%;height:auto;display:block}
+.bld-m,.bld-leg{display:none}
+@media (max-width:760px){
+  .bld{padding:16px 12px}
+  .bld-d{display:none}.bld-m{display:block}
+  .bld-leg{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .bld-leg span{font-size:12.5px;color:#CFCAC3;border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:4px 10px;display:inline-flex;align-items:center;gap:6px}
+  .bld-leg span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--g)}
+}
