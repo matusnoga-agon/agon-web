@@ -474,7 +474,24 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 @media (max-width:760px){
   .bld{padding:16px 12px}
   .bld-d{display:none}.bld-m{display:block}
-  .bld-leg{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-  .bld-leg span{font-size:12.5px;color:#CFCAC3;border:1px solid rgba(255,255,255,.14);border-radius:99px;padding:4px 10px;display:inline-flex;align-items:center;gap:6px}
-  .bld-leg span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--g)}
+  .bld-leg{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:16px}
+  .bld-leg span{font-size:12.5px;line-height:1.35;color:#9C968F;padding-left:14px;position:relative}
+  .bld-leg span::before{content:"";position:absolute;left:0;top:5px;width:7px;height:7px;border-radius:50%;background:var(--g)}
+  .bld-leg b{display:block;color:#fff;font-size:13.5px;font-weight:600}
 }
+.bld-how{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+.bh-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bh-steps>div{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:12px;position:relative}
+.bh-steps>div.bh-mid{background:var(--g);border-color:var(--g)}
+.sec-dark .bh-steps .bh-mid b,.sec-dark .bh-steps .bh-mid span{color:var(--k)}
+.bh-steps i{font-style:normal;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;background:var(--g);color:var(--k)}
+.bh-steps .bh-mid i{background:var(--k);color:var(--g)}
+.bh-steps b{font-family:var(--fh);font-size:17px}
+.bh-steps span{font-size:13.5px;line-height:1.45;color:#CFCAC3}
+.bh-steps>div:not(:last-child)::after{content:"→";position:absolute;right:-10px;top:50%;transform:translate(50%,-50%);color:var(--g);font-weight:700;z-index:1}
+.bh-ex{display:flex;flex-direction:column;gap:8px}
+.bh-ex small{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--g)}
+.sec-dark .bh-ex p{font-size:14px;color:#CFCAC3;padding:9px 12px;border-radius:10px;background:rgba(255,255,255,.04)}
+.bh-ex b{color:#fff}.bh-ex em{font-style:normal;color:var(--g);font-weight:700;margin:0 8px}
+@media (max-width:900px){.bld-how{grid-template-columns:1fr}}
+@media (max-width:600px){.bh-steps{grid-template-columns:1fr}.bh-steps>div:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-10px;transform:translate(50%,50%)}}
