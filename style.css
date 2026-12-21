@@ -487,3 +487,8 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .cs-nav a{border:1px solid var(--bd2);border-radius:999px;padding:6px 12px;font-size:14px;text-decoration:none;color:var(--k)}
 .cs-nav a:hover{border-color:var(--g);background:var(--g)}
 .hero h1{font-size:clamp(32px,3.9vw,52px)}
+
+.epbd-band{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--k);color:#fff;border-radius:18px;padding:20px 24px;text-decoration:none}
+.epbd-band span{color:var(--g);font-weight:600}
+.pl-num{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;color:var(--t2)}
+.src{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
