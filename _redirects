@@ -7,8 +7,8 @@
 /loxone-inteligentna-domacnost/*  /smart-home.html           301
 /zonova-regulacia-kurenia     /smart-home.html               301
 /zonova-regulacia-kurenia/*   /smart-home.html               301
-/referencie                   /#referencie                   301
-/referencie/*                 /#referencie                   301
+/referencie                   /referencie.html               301
+/referencie/*                 /referencie.html               301
 /kontakt                      /kontakt.html                  301
 /kontakt/*                    /kontakt.html                  301
 /konzultacia                  /#kontakt                      301

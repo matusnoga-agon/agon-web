@@ -466,3 +466,24 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .case .tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .case-award{outline:2px solid var(--g);outline-offset:6px;border-radius:24px}
 .refc-award{border:2px solid var(--g);box-shadow:0 14px 34px -20px rgba(27,22,16,.45);position:relative}
+
+/* balíky 2027 */
+.pkg .price{display:flex;flex-direction:column;gap:2px;font-size:32px;line-height:1.1}
+.pkg .price small{font-family:var(--fb);font-size:13px;font-weight:500;color:var(--mu)}
+.pkg.top{border-color:var(--g);border-width:3px;box-shadow:0 18px 40px -24px rgba(27,22,16,.45)}
+.pl{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:15px;color:var(--t2)}
+.pl li{padding-left:24px;position:relative}
+.pl li::before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border-radius:50%;background:var(--g)}
+.pl li.no{color:var(--fa)}
+.pl li.no::before{background:var(--bd2)}
+@media (max-width:760px){.pkgs .pkg.top{order:-1}}
+.seg .card{flex-basis:220px}
+/* prípadové štúdie */
+.cs{background:#fff;border:1px solid var(--bd);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:96px}
+.cs h2{font-size:30px}
+.cs h3{font-size:17px;margin-top:6px}
+.cs p{color:var(--t2);max-width:820px}
+.cs .quote{border-left:3px solid var(--g);padding-left:12px;color:var(--k);font-style:italic}
+.cs-nav{display:flex;flex-wrap:wrap;gap:8px}
+.cs-nav a{border:1px solid var(--bd2);border-radius:999px;padding:6px 12px;font-size:14px;text-decoration:none;color:var(--k)}
+.cs-nav a:hover{border-color:var(--g);background:var(--g)}
