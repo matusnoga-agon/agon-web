@@ -476,7 +476,6 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .pl li::before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border-radius:50%;background:var(--g)}
 .pl li.no{color:var(--fa)}
 .pl li.no::before{background:var(--bd2)}
-@media (max-width:760px){.pkgs .pkg.top{order:-1}}
 .seg .card{flex-basis:220px}
 /* prípadové štúdie */
 .cs{background:#fff;border:1px solid var(--bd);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:96px}
