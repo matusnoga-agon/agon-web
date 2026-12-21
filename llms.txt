@@ -1,0 +1,14 @@
+# AGON s.r.o.
+
+> AGON s.r.o. (Žilina, Slovensko) je Loxone Platinum Partner a dvojnásobný víťaz Loxone Award v kategórii Commercial (2024, 2026). Inteligentné riadenie všetkých technológií v budove – BMS, EMS a MaR – pre obchodné centrá, administratívu, hotely, priemysel a developerov. Existujúce kotly, chillery, vzduchotechniku, osvetlenie a FVE prepojíme do jedného systému Loxone bez veľkých stavebných zásahov a za plnej prevádzky.
+
+## Hlavné stránky
+- [EPBD a BACS – sprievodca povinnou automatizáciou budov](https://agon-is.sk/epbd.html): koho sa týka povinnosť BACS podľa smernice (EÚ) 2024/1275 (nad 290 kW, nad 70 kW do 31. 12. 2029), riadenie osvetlenia, termíny, FAQ.
+- [BMS, EMS a MaR](https://agon-is.sk/bms-a-mar.html): modernizácia a integrácia riadenia budov.
+- [FVE a batérie](https://agon-is.sk/fve-a-baterie.html): riadenie FVE, batérií, nabíjania a výkonových špičiek.
+- [Referencie a prípadové štúdie](https://agon-is.sk/referencie.html): Decathlon, AC Petržalka, Dom Nuvo, KROS, OC Idea a ďalšie.
+- [Orientačné balíky](https://agon-is.sk/#balicky): Štart od 12 900 €, Optimum od 15 900 €, Premium od 25 900 € (bez DPH).
+
+## Kontakt
+- Telefón: +421 907 741 831, e-mail: info@agon-is.sk
+- Showroom: K cintorínu 2, 010 04 Závodie (Žilina), po dohode
