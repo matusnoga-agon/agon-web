@@ -67,7 +67,7 @@
   var log = document.querySelector('.chat-log');
   var PHONE = '+421 907 741 831';
   var answers = [
-    { k: ['cena', 'stoj', 'koľko', 'kolko', 'rozpočet', 'rozpocet', 'cenu'], a: 'Orientačne od 12 900 € (Štart), 15 000 € (Optimum) a 25 900 € (Premium) bez DPH. Presnú cenu stanovíme po obhliadke a teste komunikácie. Nechajte mi e-mail alebo telefón a pripravíme orientačný rozpočet zdarma.' },
+    { k: ['cena', 'stoj', 'koľko', 'kolko', 'rozpočet', 'rozpocet', 'cenu'], a: 'Orientačne od 12 900 € (Štart), 15 900 € (Optimum) a 25 900 € (Premium) bez DPH. Presnú cenu stanovíme po obhliadke a teste komunikácie. Nechajte mi e-mail alebo telefón a pripravíme orientačný rozpočet zdarma.' },
     { k: ['modbus', 'napoj', 'existuj', 'starý', 'stary', 'siemens', 'honeywell', 'integr'], a: 'Vo väčšine prípadov áno – cez Modbus TCP/RTU, M-Bus, DALI alebo digitálne a analógové signály. Pred záväznou ponukou to vždy overíme testom komunikácie.' },
     { k: ['fve', 'fotovolt', 'batér', 'bater', 'bess', 'solár', 'solar', 'nabíj', 'nabij', 'wallbox', 'špičk', 'spick'], a: 'Áno, riadime FVE, batérie a nabíjačky podľa spotreby budovy, rezervovanej kapacity a cien elektriny. Viac nájdete na stránke FVE a batérie.' },
     { k: ['smart', 'dom', 'byt', 'developer', 'rodinn'], a: 'Robíme aj smart home pre rodinné domy a developerské projekty. Radi vás privítame v showroome na adrese K cintorínu 2 v Závodí (Žilina).' },
