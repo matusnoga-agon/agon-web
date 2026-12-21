@@ -1,4 +1,29 @@
+# Vyhľadávače a AI vyhľadávanie sú vítané
 User-agent: *
+Allow: /
+
+# ChatGPT (OpenAI)
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: GPTBot
+Allow: /
+
+# Claude (Anthropic)
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity, Google Gemini, Bing / Copilot
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://agon-is.sk/sitemap.xml
