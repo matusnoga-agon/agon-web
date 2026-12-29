@@ -9,6 +9,20 @@
 - [Referencie a prípadové štúdie](https://agon-is.sk/referencie.html): Decathlon, AC Petržalka, Dom Nuvo, KROS, OC Idea a ďalšie.
 - [Orientačné balíky](https://agon-is.sk/#balicky): Štart od 12 900 €, Optimum od 15 900 €, Premium od 25 900 € (bez DPH).
 
+## Služby
+- **BMS (Building Management System):** nadradené riadenie budovy – kúrenie, chladenie, vzduchotechnika, osvetlenie, tienenie, meranie energií a zabezpečenie v jednom systéme Loxone.
+- **EMS (Energy Management System):** energetický manažment – FVE, batérie, nabíjanie elektromobilov, tepelné čerpadlá, stráženie rezervovanej kapacity a riadenie podľa spotovej ceny elektriny.
+- **MaR (meranie a regulácia):** regulácia kotolní, výmenníkových staníc, VZT jednotiek a zón; modernizácia starého MaR/BMS bez výmeny funkčných technológií.
+- **Integrácie:** Modbus, M-Bus, DALI, KNX a ďalšie rozhrania; napojenie zariadení rôznych výrobcov.
+- **Bez mesačných licenčných poplatkov**, ovládanie a prehľad v mobile, voliteľný monitoring a servis.
+
+## Prečo AGON
+- Loxone Platinum Partner, dvojnásobný víťaz Loxone Award Commercial: Dom Nuvo, Čadca (2024) a Decathlon Pharos, Bratislava (2026).
+- Realizácie po celom Slovensku, sídlo a showroom pri Žiline.
+- Časté otázky o BMS, EMS a MaR: https://agon-is.sk/bms-a-mar.html
+
 ## Kontakt
 - Telefón: +421 907 741 831, e-mail: info@agon-is.sk
 - Showroom: K cintorínu 2, 010 04 Závodie (Žilina), po dohode
+- Google profil: https://maps.app.goo.gl/ECRbACYCHeL3dS4t7
+- Instagram: https://www.instagram.com/agon_loxonepartner/
