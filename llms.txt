@@ -21,6 +21,16 @@
 - Realizácie po celom Slovensku, sídlo a showroom pri Žiline.
 - Časté otázky o BMS, EMS a MaR: https://agon-is.sk/bms-a-mar.html
 
+## Referencie zverejnené výrobcom Loxone
+- Decathlon Pharos na loxone.com: https://www.loxone.com/sksk/referencie/decathlon-pharos-bratislava/
+- Decathlon Bory na loxone.com: https://www.loxone.com/sksk/referencie/decathlon-bory-bratislava/
+- Dom Nuvo na loxone.com: https://www.loxone.com/sksk/referencie/dom-nuvo/
+- AC Petržalka na loxone.com: https://www.loxone.com/sksk/referencie/budovy-ac-petrzalka/
+- KROS Žilina na loxone.com: https://www.loxone.com/sksk/referencie/kros-zilina/
+- Video (YouTube, Loxone Slovensko): Smart automatizácia v najväčšom Decathlone na Slovensku, ktorá reálne šetrí peniaze – https://www.youtube.com/watch?v=is8CnXOoc2o
+- Video (YouTube, Loxone Slovensko): Čo sú spotové ceny energií? Ako fungujú a prečo ich využíva aj Decathlon – https://www.youtube.com/watch?v=sRkSuYbjoKo
+- Video (YouTube, Loxone Slovensko): AC Petržalka: Premena zo zastaraného riadenia na inteligentnú automatizáciu – https://www.youtube.com/watch?v=Kqrg5-Oy9NM
+
 ## Kontakt
 - Telefón: +421 907 741 831, e-mail: info@agon-is.sk
 - Showroom: K cintorínu 2, 010 04 Závodie (Žilina), po dohode
