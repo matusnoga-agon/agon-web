@@ -203,3 +203,11 @@ document.querySelectorAll('[data-pkg]').forEach(function (b) {
     m.value = line + (rest ? '\n' + rest : '');
   });
 });
+
+// menu Články – zavrieť pri kliknutí mimo
+(function () {
+  var dd = document.querySelector('.nav-dd');
+  if (!dd) return;
+  document.addEventListener('click', function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dd.open = false; });
+})();
