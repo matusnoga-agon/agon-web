@@ -34,6 +34,7 @@
 ## Časté otázky (odpovede na webe)
 - Čo robí AGON, pre aké budovy, koľko sa dá ušetriť: https://agon-is.sk/#otazky
 - BMS, EMS a MaR – definície, rozdiely, cena, licencie: https://agon-is.sk/bms-a-mar.html
+- BMS, EMS a MaR – aký je rozdiel (článok s porovnaním): https://agon-is.sk/bms-ems-mar-rozdiel.html
 - EPBD a BACS – povinnosť riadenia budov: https://agon-is.sk/epbd.html
 - FVE, batérie a riadenie podľa spotových cien: https://agon-is.sk/fve-a-baterie.html#otazky
 - Smart home Loxone: https://agon-is.sk/smart-home.html#otazky
