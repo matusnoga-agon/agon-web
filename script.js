@@ -203,3 +203,20 @@ document.querySelectorAll('[data-pkg]').forEach(function (b) {
     m.value = line + (rest ? '\n' + rest : '');
   });
 });
+
+// menu Články – zavrieť pri kliknutí mimo
+(function () {
+  var dd = document.querySelector('.nav-dd');
+  if (!dd) return;
+  document.addEventListener('click', function (e) { if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') dd.open = false; });
+})();
+
+// hlavné menu – zavrieť pri kliknutí mimo alebo Esc
+(function () {
+  var mb = document.querySelector('.menu-btn'), nav = document.querySelector('.nav');
+  if (!mb || !nav) return;
+  function close() { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }
+  document.addEventListener('click', function (e) { if (nav.classList.contains('open') && !nav.contains(e.target) && !mb.contains(e.target)) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
