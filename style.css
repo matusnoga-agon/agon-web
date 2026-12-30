@@ -625,3 +625,11 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
 .nav .nav-ddm a{border-bottom:0;padding:8px 0;font-size:14.5px}
 .nav-ddm .nav-dd-all{border-top:0}
 @media (max-width:600px){.hdr-cta{display:none}.nav{left:0;width:auto;border-radius:0;border-left:0;border-right:0}}
+
+/* obrázky článkov */
+.art-cover{width:100%;max-width:760px;height:auto;border-radius:18px;margin-top:8px;display:block}
+.pc{padding:0;overflow:hidden}
+.pc img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block}
+.pc b,.pc span,.pc em{padding:0 18px}
+.pc b{padding-top:6px}.pc em{padding-bottom:18px}
+.pc:not(:has(img)) b{padding-top:18px}
