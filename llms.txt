@@ -39,7 +39,7 @@
 - FVE, batérie a riadenie podľa spotových cien: https://agon-is.sk/fve-a-baterie.html#otazky
 - Smart home Loxone: https://agon-is.sk/smart-home.html#otazky
 
-## Články – odborné texty
+## Tipy a návody – odborné články
 - Prehľad: https://agon-is.sk/poradna.html
 - BMS, EMS a MaR: aký je rozdiel a čo potrebuje vaša budova: https://agon-is.sk/bms-ems-mar-rozdiel.html
 - Modernizácia MaR bez výmeny technológií: ako vymeniť staré riadenie budovy: https://agon-is.sk/modernizacia-mar.html
