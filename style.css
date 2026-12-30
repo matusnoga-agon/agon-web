@@ -607,3 +607,21 @@ a[x-apple-data-detectors],a[href^="x-apple-data-detectors"]{color:inherit!import
   .nav .nav-ddm a{border-bottom:0;padding:9px 0;font-size:15.5px}
   .nav-ddm .nav-dd-all{border-top:0}
 }
+
+/* menu len na rozkliknutie (všetky šírky) */
+.hdr .wrap{position:relative}
+.hdr .logo{margin-right:auto}
+.hdr-cta{min-height:44px;padding:10px 18px;font-size:15px;white-space:nowrap}
+.menu-btn{display:inline-flex!important}
+.nav{display:none!important;position:absolute;right:0;left:auto;top:76px;width:340px;max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:1px solid var(--bd);border-radius:0 0 16px 16px;box-shadow:0 18px 40px rgba(0,0,0,.12);flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 18px;font-size:16px}
+.nav.open{display:flex!important}
+.nav>a{padding:13px 0;border-bottom:1px solid var(--bd);font-size:16px}
+.nav a.on{box-shadow:none;font-weight:600}
+.nav>.btn{display:none}
+.nav-dd{border-bottom:1px solid var(--bd)}
+.nav-dd summary{padding:13px 0;font-size:16px;width:100%;justify-content:space-between}
+.nav-dd.on summary{box-shadow:none}
+.nav-ddm{position:static;width:auto;border:0;box-shadow:none;padding:0 0 10px 12px}
+.nav .nav-ddm a{border-bottom:0;padding:8px 0;font-size:14.5px}
+.nav-ddm .nav-dd-all{border-top:0}
+@media (max-width:600px){.hdr-cta{display:none}.nav{left:0;width:auto;border-radius:0;border-left:0;border-right:0}}
