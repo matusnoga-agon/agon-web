@@ -220,3 +220,36 @@ document.querySelectorAll('[data-pkg]').forEach(function (b) {
   document.addEventListener('click', function (e) { if (nav.classList.contains('open') && !nav.contains(e.target) && !mb.contains(e.target)) close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 })();
+
+// súhlas s cookies + Microsoft Clarity (načíta sa len po súhlase)
+(function () {
+  var KEY = 'agon-cookies';
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function loadClarity() {
+    if (window.__clarityLoaded) return; window.__clarityLoaded = true;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', '1027mwcotuw');
+    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+  }
+  function banner() {
+    if (document.getElementById('ck')) return;
+    var d = document.createElement('div'); d.id = 'ck'; d.className = 'ck'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Súhlas s cookies');
+    d.innerHTML = '<p><b>Pomôžte nám vylepšiť web.</b> So súhlasom použijeme analytické cookies Microsoft Clarity, aby sme videli, ako sa web používa (kliky, posúvanie). Žiadna reklama. <a href="ochrana-osobnych-udajov.html#cookies">Viac</a></p><div class="ck-b"><button type="button" class="btn btn-o" data-v="no">Odmietnuť</button><button type="button" class="btn btn-g" data-v="yes">Prijať</button></div>';
+    document.body.appendChild(d);
+    d.addEventListener('click', function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute('data-v'); if (!v) return;
+      set(v); d.remove(); if (v === 'yes') loadClarity();
+      else if (window.__clarityLoaded && window.clarity) window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
+    });
+  }
+  var s = get();
+  if (s === 'yes') loadClarity(); else if (s !== 'no') banner();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-cookies]'); if (!a) return;
+    e.preventDefault(); banner();
+  });
+})();
